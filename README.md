@@ -129,8 +129,8 @@ Ask it about gold prices, currency exchange rates, or economic news in Egypt and
 ### Installation
 
 ```bash
-git clone <your-repo-url>
-cd financial-ai-agent
+git clone https://github.com/lixmed/AIAdvisor.git
+cd AIAdvisor
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
